@@ -1,0 +1,19 @@
+# macOS / Xcode
+.DS_Store
+.build/
+xcuserdata/
+DerivedData/
+*.xcuserstate
+# Swift Playgrounds が自動生成するサムネイル（Apple のアイコン画像を含む）
+Purikura.swiftpm/.swiftpm/playgrounds/
+
+# 個人の作業メモ
+PLAN.md
+
+# 顔写真とそのランドマークは絶対に公開しない（写っている人の同意が必要なため）
+Purikura.swiftpm/Resources/*.jpg
+Purikura.swiftpm/Resources/*.jpeg
+Purikura.swiftpm/Resources/*.png
+Purikura.swiftpm/Resources/*.heic
+Purikura.swiftpm/Resources/*.HEIC
+Purikura.swiftpm/Resources/*.json
